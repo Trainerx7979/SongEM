@@ -1,4 +1,4 @@
-# SongEM — Ambient Mix Scanner
+# SongEM — (Song Energy Meter) Ambient Mix Scanner
 
 Scan a large batch of song generations and get back, per song, an
 overview of its strengths, an energy-over-time timeline, and a
