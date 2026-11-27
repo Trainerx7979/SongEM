@@ -34,6 +34,10 @@ locally. MIT licensed.
 | `<Song>/spectrogram_clean.png` | Spectrogram only — no title, axes or energy strip — for Orange / KNIME image work. |
 | `<Song>/energy_timeline.txt` | Energy per 30 s segment as text bars. |
 
+Example Web Report
+<img width="1828" height="928" alt="Screenshot" src="https://github.com/Trainerx7979/SongEM/blob/main/Screenshots/SongEM_Report_a.png" />
+<img width="1828" height="928" alt="Screenshot" src="https://github.com/Trainerx7979/SongEM/blob/main/Screenshots/SongEM_Report_b.png" />
+
 ## Install
 
 Python 3.10+.
